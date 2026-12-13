@@ -1,1 +1,2 @@
 Funktion B: Aufgaben als erledigt markieren
+- Erledigte Aufgaben durchstreichen
