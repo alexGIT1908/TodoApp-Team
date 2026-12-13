@@ -1,1 +1,2 @@
 Funktion A: Aufgaben nach Datum sortieren
+- Sortierung aufsteigend und absteigend
